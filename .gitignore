@@ -15,3 +15,10 @@ yarn-error.log*
 dist/
 build/
 .DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
