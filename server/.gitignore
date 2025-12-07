@@ -21,4 +21,4 @@ build/
 .idea/
 
 # OS files
-Thumbs.db
+Thumbs.db.env 
